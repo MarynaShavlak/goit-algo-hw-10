@@ -32,8 +32,8 @@ def main() -> None:
         dp_times = [r[2] for r in rows]
 
         plt.figure(figsize=(8, 5))
-        plt.plot(amounts, greedy_times, "o-", label="greedy  O(m)", color="#2563eb")
-        plt.plot(amounts, dp_times, "s-", label="dynamic programming  O(amount·m)", color="#dc2626")
+        plt.plot(amounts, greedy_times, "o-", label="greedy  O(m)", color="tab:blue")
+        plt.plot(amounts, dp_times, "s-", label="dynamic programming  O(amount·m)", color="tab:red")
         plt.xscale("log")
         plt.yscale("log")
         plt.xlabel("Сума (amount)")
@@ -42,7 +42,7 @@ def main() -> None:
         plt.grid(True, which="both", ls="--", alpha=0.4)
         plt.legend()
         plt.tight_layout()
-        plt.savefig("benchmark.png", dpi=130)
+        plt.savefig("benchmark.png")
         print("\nГрафік збережено у benchmark.png")
     except ImportError:
         print("\nmatplotlib не встановлено — графік пропущено "
