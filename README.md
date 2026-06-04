@@ -39,7 +39,6 @@ goit-algo-hw-10/
     ├── convergence.py         # збіжність похибки → convergence.png
     ├── monte_carlo.png        # площа й випадкові точки (всередині/зовні)
     ├── convergence.png        # графік збіжності (лог-лог)
-    ├── area.png               # ілюстрація площі під кривою
     ├── README.md
     └── requirements.txt
 ```
